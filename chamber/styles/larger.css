@@ -1,4 +1,4 @@
-@media only screen and (min-width: 38rem) {
+@media only screen and (min-width: 1025px) {
 
     main {
         width: 95%;
@@ -117,4 +117,14 @@
         width: 100%;
     }
 
+
+
+
+    .area {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .place-card {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    }
 }

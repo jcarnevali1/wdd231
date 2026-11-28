@@ -1,0 +1,19 @@
+@media only screen and (min-width: 641px) {
+    .place-card {
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-areas:
+        "name name"
+        "image description"
+        "image address"
+        "button button";
+    }
+
+    .place-card img {
+        transition: filter 0.3s ease;
+    }
+
+    .place-card img:hover {
+        filter: brightness(1.15);
+    }
+}
