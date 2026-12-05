@@ -120,6 +120,10 @@ section {
     padding: 0;
 }
 
+#navigation a.active {
+    font-weight: 750;
+}
+
 .main-button {
     padding: 15px 20px;
     text-decoration: none;

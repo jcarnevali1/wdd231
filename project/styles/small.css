@@ -121,6 +121,10 @@ section {
     padding: 0;
 }
 
+#navigation a.active {
+    font-weight: 750;
+}
+
 
 .hero-section {
     padding: 0;
