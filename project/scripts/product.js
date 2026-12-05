@@ -59,8 +59,10 @@ async function getProducts() {
         displayProducts(filteredProducts);
 
         const activeLink = document.querySelector(`#navigation a[href="products.html?category=${category}"]`);
-         activeLink.classList.add("active");
-        activeLink.setAttribute("aria-current", "page");
+        if (activeLink) {
+            activeLink.classList.add("active");
+            activeLink.setAttribute("aria-current", "page");
+        }
     } catch (error) {
         console.error(error);
     }
