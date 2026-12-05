@@ -32,10 +32,10 @@ export const spotlights = [
         desktopImage: "images/onyx_fold_spotlight.webp",
         phoneImage: "images/onyx_fold_phone_spotlight.webp",
         features: [
-            "65-inch 4K OLED display with exceptional contrast, vibrant colors, and incredibly deep blacks.",
-            "Onyx Vision X processor. Intelligent AI-powered upscaling for remarkable picture quality.",
-            "Adaptive 144Hz refresh rate. Ultra-smooth motion for immersive gaming, sports, and entertainment.",
-            "Immersive spatial audio with Dolby Atmos. Experience cinematic sound from the comfort of your home."
+            "Foldable AMOLED display. Unfold a larger screen for work, entertainment, and multitasking.",
+            "Onyx X1 processor. Enjoy smooth performance across your favorite apps.",
+            "Advanced camera system. Capture detailed photos and videos, open or folded.",
+            "Compact folding design. Carry a larger screen comfortably in your pocket."
         ]
     }
 ];
