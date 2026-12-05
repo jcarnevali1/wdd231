@@ -1,0 +1,39 @@
+@media only screen and (min-width: 1025px) {
+
+    #navigation {
+        display: flex;
+        justify-self: center;
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .ham-navigation {
+        display: none;
+    }
+
+    #navigation img {
+        display: block;
+    }
+
+
+    .links {
+        flex-direction: row;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+
+    .products {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .product img {
+        transition: transform 0.3s ease;
+    }
+
+    .product img:hover {
+        transform: scale(1.05);
+    }
+}

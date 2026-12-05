@@ -1,0 +1,49 @@
+@media only screen and (min-width: 38rem) {
+
+    #navigation {
+        display: flex;
+        justify-self: center;
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .ham-navigation {
+        display: none;
+    }
+
+    #navigation img {
+        display: block;
+    }
+
+
+    .links {
+        flex-direction: row;
+    }
+
+    h1 {
+        font-size: 70px;
+    }
+
+
+    .product {
+        grid-template-columns: repeat(3, 1fr);
+        margin: 50px 80px;
+        gap: 100px;
+    }
+
+    .product-image {
+        grid-column: span 2;
+        padding: 0 10%;
+    }
+
+    .product-image img {
+        height: 700px;
+    }
+
+
+    .buy-button, .finance-button {
+        width: 60%;
+        align-self: flex-start;
+        margin: 0;
+    }
+}

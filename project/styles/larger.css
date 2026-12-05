@@ -1,0 +1,118 @@
+@media only screen and (min-width: 38rem) {
+
+    #navigation {
+        display: flex;
+        justify-self: center;
+        flex-direction: row;
+        gap: 25px;
+    }
+
+    .ham-navigation {
+        display: none;
+    }
+
+    #navigation img {
+        display: block;
+    }
+
+
+
+
+    .hero {
+        display: block;
+        width: 100%;
+        height: 1000px;
+        object-fit: cover;
+    }
+
+    .phone-hero {
+        display: none;
+    }
+
+
+    .news {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-info h1 {
+        font-size: 100px;
+        max-width: none;
+        margin: -10px;
+    }
+
+    .product-info p {
+        font-size: 20px;
+    }
+
+    .card-info p {
+        padding: 0 90px;
+    }
+
+
+
+    #spotlight-features {
+        display: block;
+        text-align: end;
+        margin: 0;
+        padding: 0;
+        color: #000;
+        max-width: 40%;
+    }
+
+    .device-info {
+        text-align: end;
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .device-info h2 {
+        color: #000;
+        font-size: 80px;
+        font-weight: 680;
+        text-align: end;
+        max-width: 40%;
+        text-shadow: none;
+    }
+
+    .device-info p {
+        color: #fff;
+        text-align: end;
+        font-size: 19px;
+        max-width: 40%;
+        text-shadow: none;
+        background-color: #0071E3;
+    }
+
+    .device-info {
+        padding: 0 120px;
+    }
+
+    .device-spotlight img {
+        height: 50rem;
+    }
+
+    .desktop-spotlight {
+        display: block;
+        border-radius: 15px;
+    }
+
+    .phone-spotlight {
+        display: none;
+    }
+
+
+    .question {
+        flex-direction: row;
+    }
+
+    .questions h2 {
+        font-weight: 600;
+        font-size: 70px;
+    }
+
+
+    .links {
+        flex-direction: row;
+    }
+
+}

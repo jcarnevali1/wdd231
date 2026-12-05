@@ -1,0 +1,98 @@
+[
+    {
+        "name": "Onyx 26",
+        "price": 899,
+        "image": "images/onyx_26.webp",
+        "category": "Smartphone"
+    },
+    {
+        "name": "Onyx 26 Pro",
+        "price": 1099,
+        "image": "images/onyx_26_pro.webp",
+        "category": "Smartphone"
+    },
+    {
+        "name": "Onyx 26 Pro Ultra",
+        "price": 1299,
+        "image": "images/onyx_26_pro_ultra.webp",
+        "category": "Smartphone"
+    },
+    {
+        "name": "Onyx Fold",
+        "price": 1899,
+        "image": "images/onyx_fold.webp",
+        "category": "Foldable Smartphone"
+    },
+    {
+        "name": "Onyx Book",
+        "price": 999,
+        "image": "images/onyx_book.webp",
+        "category": "Laptop"
+    },
+    {
+        "name": "Onyx Studio",
+        "price": 1699,
+        "image": "images/onyx_studio.webp",
+        "category": "Laptop"
+    },
+    {
+        "name": "Onyx Air",
+        "price": 1099,
+        "image": "images/onyx_air.webp",
+        "category": "Laptop"
+    },
+    {
+        "name": "Onyx Pro",
+        "price": 2499,
+        "image": "images/onyx_pro.webp",
+        "category": "Laptop"
+    },
+    {
+        "name": "Onyx Pad",
+        "price": 559,
+        "image": "images/onyx_pad.webp",
+        "category": "Tablet"
+    },
+    {
+        "name": "Onyx Pad Ultra",
+        "price": 899,
+        "image": "images/onyx_pad_ultra.webp",
+        "category": "Tablet"
+    },
+    {
+        "name": "Onyx Watch",
+        "price": 349,
+        "image": "images/onyx_watch.webp",
+        "category": "Smartwatch"
+    },
+    {
+        "name": "Onyx Pulse",
+        "price": 149,
+        "image": "images/onyx_pulse.webp",
+        "category": "Smartwatch"
+    },
+    {
+        "name": "Onyx Band",
+        "price": 99,
+        "image": "images/onyx_band.webp",
+        "category": "Fitness"
+    },
+    {
+        "name": "Onyx Vision",
+        "price": 1599,
+        "image": "images/onyx_vision.webp",
+        "category": "Smart TV"
+    },
+    {
+        "name": "Onyx Frame",
+        "price": 1999,
+        "image": "images/onyx_frame.webp",
+        "category": "Smart TV"
+    },
+    {
+        "name": "Onyx Core",
+        "price": 149,
+        "image": "images/onyx_core.webp",
+        "category": "Smart Home"
+    }
+]

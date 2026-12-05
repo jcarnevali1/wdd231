@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Onyx Website Planning Document | WDD 231 | Week 05">
+    <meta name="author" content="Jean Franco Carnevali">
+    <title>Buy | Onyx US</title>
+    <link rel="stylesheet" href="styles/buy-small.css">
+    <link rel="stylesheet" href="styles/buy-larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/buy-product.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="images/onyx_icon.svg">
+</head>
+<body>
+    <header>
+        <div class="ham-navigation">
+            <a href="index.html"><img src="images/onyx_logo_footer.svg" alt="Company Logo" width="90"></a>
+            <button id="ham-btn" class="hamburger" aria-label="Toggle Menu"></button>
+        </div>
+
+        <nav id="navigation">
+            <a href="index.html"><img src="images/onyx_logo_black.svg" alt="Company Logo" width="20"></a>
+            <a href="products.html">Smartphones</a>
+            <a href="products.html">Monitors</a>
+            <a href="products.html">Laptops</a>
+            <a href="products.html">TVs</a>
+            <a href="products.html">Tablets</a>
+            <a href="products.html">Smartwatches</a>
+            <a href="support.html">Support</a>
+        </nav>
+    </header>
+    <main>
+        <div class="product">
+            <div class="product-image">
+                <img id="product-image" alt="Device">
+            </div>
+            <div class="product-info">
+                <h1 id="product-name"></h1>
+                <p id="product-specs"></p>
+                <p><b>Earn Onyx Rewards Cash Credits*</b></p>
+                <h2 id="product-price"></h2>
+                <button class="buy-button">Buy</button>
+                <button class="finance-button">Finance</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <img src="images/onyx_logo_footer.svg" alt="Company Logo" width="90">
+        <p> © <span id="currentyear"></span> Onyx Corporation. All Rights Reserved.</p>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="support.html">Support</a>
+            <a href="references.html">References</a>
+        </div>
+    </footer>
+</body>
+</html>

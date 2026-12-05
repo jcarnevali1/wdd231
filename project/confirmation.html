@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Onyx Website Planning Document | WDD 231 | Week 05">
+    <meta name="author" content="Jean Franco Carnevali">
+    <title>Thank You! | Onyx US</title>
+    <link rel="stylesheet" href="styles/confirmation-small.css">
+    <link rel="stylesheet" href="styles/confirmation-larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/confirmation.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="images/onyx_icon.svg">
+</head>
+<body>
+    <header>
+        <div class="ham-navigation">
+            <a href="index.html"><img src="images/onyx_logo_footer.svg" alt="Company Logo" width="90"></a>
+            <button id="ham-btn" class="hamburger" aria-label="Toggle Menu"></button>
+        </div>
+
+        <nav id="navigation">
+            <a href="index.html"><img src="images/onyx_logo_black.svg" alt="Company Logo" width="20"></a>
+            <a href="products.html">Smartphones</a>
+            <a href="products.html">Monitors</a>
+            <a href="products.html">Laptops</a>
+            <a href="products.html">TVs</a>
+            <a href="products.html">Tablets</a>
+            <a href="products.html">Smartwatches</a>
+            <a href="support.html">Support</a>
+        </nav>
+    </header>
+    <main>
+        <img class="logo" src="images/onyx_logo_black.svg" alt="Company Logo">
+        <h1>Thank You!</h1>
+        <p class="description">Thank you for contacting Onyx Support. Your request has been received, and our team will get back to you as soon as possible.</p>
+        <div class="form-results">
+            <p>First Name: <span id="first-name"></span></p>
+            <p>Last Name: <span id="last-name"></span></p>
+            <p>Email: <span id="email"></span></p>
+            <p>Country: <span id="country"></span></p>
+            <p>Message: <span id="message"></span></p>
+        </div>
+        <a href="support.html" class="main-button">Back</a>
+    </main>
+    <footer>
+        <img src="images/onyx_logo_footer.svg" alt="Company Logo" width="90">
+        <p> © <span id="currentyear"></span> Onyx Corporation. All Rights Reserved.</p>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="support.html">Support</a>
+            <a href="references.html">References</a>
+        </div>
+    </footer>
+</body>
+</html>

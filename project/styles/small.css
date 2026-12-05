@@ -1,0 +1,404 @@
+:root {
+    --primary-color: #0071E3;
+    --background-color: #fff;
+    --secondary-color: #000;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "DM Sans", sans-serif;
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+    
+}
+
+
+header {
+    position: absolute;
+    padding: 20px;
+    background-color: rgb(255 255 255 / 0%);
+    z-index: 100;
+    width: 100%;
+}
+
+footer {
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 35px;
+}
+
+footer p, .links a {
+    color: rgb(0 0 0 / 70%);
+    text-decoration: none;
+}
+
+footer p {
+    font-weight: 750;
+}
+
+.links a {
+    color: rgb(0 0 0 / 70%);
+    font-weight: 550;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+
+section {
+    padding: 8px;
+}
+
+
+.ham-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 3px 0 10px;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.3rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--background-color);
+}
+
+.hamburger::before {
+    content: "\2630";
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+}
+
+#navigation {
+    justify-self: center;
+    align-items: center;
+    gap: 15px;
+    display: none;
+}
+
+#navigation img {
+    display: none;
+}
+
+#navigation.show {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--secondary-color);
+    width: 100%;
+    padding: 20px 10px;
+    gap: 20px;
+}
+
+#navigation.show a {
+    padding: 5px;
+}
+
+#navigation a {
+    text-decoration: none;
+    color: var(--background-color);
+    font-weight: 550;
+    font-size: .8rem;
+}
+
+#navigation ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.hero-section {
+    padding: 0;
+    position: relative;
+}
+
+.hero {
+    display: none;
+    animation: fadeIn 0.8s ease-out both;
+}
+
+.phone-hero {
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+    animation: fadeIn 0.8s ease-out both;
+}
+
+.info {
+    position: absolute;
+    top: 100px;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+
+.product-info p {
+    font-size: 15px;
+    font-weight: 450;
+    color: var(--background-color);
+    margin: 0;
+}
+
+.product-info img {
+    width: 90%;
+    max-width: 380px;
+}
+
+.product-info h1 {
+    font-size: 50px;
+    font-weight: 650;
+    max-width: 300px;
+    color: var(--background-color);
+    margin: 0;
+    font-family: "DM Sans", sans-serif;
+}
+
+
+.main-button, .secondary-button, .third-button {
+    padding: 15px 20px;
+    text-decoration: none;
+    border-radius: 100px;
+    font-weight: 550;
+    font-size: 15px;
+    margin: 0 auto;
+    font-family: "DM Sans", sans-serif;
+    border: none;
+}
+
+.main-button {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+}
+
+.secondary-button {
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+}
+
+.third-button {
+    background-color: var(--secondary-color);
+    color: var(--background-color);
+    cursor: pointer;
+    margin: 0;
+}
+
+
+
+.news {
+    margin: 10px 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.card {
+    position: relative;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 23rem;
+    display: block;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.card-info, .device-info {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    bottom: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: right;
+    color: white;
+}
+
+.card-info p, .device-info p {
+    padding: 0 30px;
+    font-size: 1.2rem;
+    font-weight: 580;
+    text-align: center;
+}
+
+.card-info p {
+    text-shadow: 0 2px 5px rgb(0 0 0 / 40%);
+}
+
+.card-info a {
+    margin-top: auto;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 10%);
+}
+
+
+
+.device-spotlight {
+    position: relative;
+    border-radius: 0;
+    margin: 0;
+}
+
+.device-info {
+    padding: 50px 0;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: start;
+    align-items: center;
+}
+
+.device-info h2 {
+    margin: -20px 0;
+    font-weight: 600;
+    font-size: 50px;
+    text-align: center;
+    text-shadow: 0 2px 15px rgb(0 0 0 / 40%);
+}
+
+.device-info p {
+    max-width: 570px;
+    font-size: 15px;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    text-shadow: 0 2px 12px rgb(0 0 0 / 60%);
+}
+
+#spotlight-features {
+    display: none;
+    list-style-type: none;
+}
+
+.device-info a {
+    margin: 0;
+}
+
+.desktop-spotlight {
+    display: none;
+}
+
+.phone-spotlight {
+    display: block;
+    height: 50rem;
+    border-radius: 0;
+}
+
+.phone-spotlight, .desktop-spotlight {
+    width: 100%;
+    object-fit: cover; 
+}
+
+
+.questions {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-top: 20px;
+}
+
+.questions h2 {
+    font-weight: 700;
+    font-size: 30px;
+    text-align: center;
+}
+
+.question {
+    border-bottom: solid 2px rgb(0 0 0 / 10%);
+    padding: 15px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.question p {
+    font-weight: 550;
+}
+
+
+
+#question-details {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 10%);
+    padding: 25px;
+}
+
+#question-details p, #question-details h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+#question-details p {
+    margin-top: 10px;
+}
+
+#question-details h2 {
+    font-size: 30px;
+}
+
+#question-details::backdrop {
+    backdrop-filter: blur(15px);
+}
+
+#closeModal {
+    margin-top: 15px;
+    border-radius: 100px;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-weight: 550;
+    font-size: 15px;
+    font-family: "DM Sans", sans-serif;
+}
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
