@@ -122,6 +122,7 @@ section {
 
 #navigation a.active {
     font-weight: 750;
+    color: var(--primary-color);
 }
 
 .main-button {

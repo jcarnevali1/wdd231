@@ -1,6 +1,8 @@
 const productContainer = document.querySelector("#products");
 
 function displayProducts(products) {
+    productContainer.innerHTML = "";
+
     products.forEach(product => {
         const card = document.createElement("div");
         const image = document.createElement("img");
@@ -23,6 +25,7 @@ function displayProducts(products) {
         price.textContent = `$${product.price}`;
         category.textContent = product.category;
         button.textContent = "Buy";
+
         const params = new URLSearchParams({
             name: product.name,
             price: product.price,
@@ -44,8 +47,20 @@ function displayProducts(products) {
 async function getProducts() {
     try {
         const response = await fetch("scripts/products.json");
-        const data = await response.json();
-        displayProducts(data);
+        const products = await response.json();
+
+        const params = new URLSearchParams(window.location.search);
+        const category = params.get("category");
+
+        const filteredProducts = category ? products.filter(product =>
+            product.category === category
+        ) : products;
+
+        displayProducts(filteredProducts);
+
+        const activeLink = document.querySelector(`#navigation a[href="products.html?category=${category}"]`);
+         activeLink.classList.add("active");
+        activeLink.setAttribute("aria-current", "page");
     } catch (error) {
         console.error(error);
     }

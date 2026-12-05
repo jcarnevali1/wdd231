@@ -6,8 +6,16 @@
     <meta name="description" content="Website References.">
     <meta name="author" content="Jean Franco Carnevali">
     <title>Onyx | References</title>
+    <link rel="stylesheet" href="styles/products-small.css">
+    <link rel="stylesheet" href="styles/products-large.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
 
     <link rel="icon" href="images/onyx_icon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
 
     <meta property="og:title" content="Onyx Corporation | References">
     <meta property="og:description" content="Website References.">
@@ -15,27 +23,52 @@
     <meta property="og:url" content="https://jcarnevali1.github.io/wdd231">
 </head>
 <body>
-    <h1>References</h1>
+    <header>
+        <div class="ham-navigation">
+            <a href="index.html"><img src="images/onyx_logo_footer.svg" alt="Company" width="90"></a>
+            <button id="ham-btn" class="hamburger" aria-label="Toggle Menu"></button>
+        </div>
 
-    <h2>Fonts</h2>
-    <p>The font used is from Google Fonts.</p>
-    <ul>
-        <li>
-            <a href="https://fonts.google.com/specimen/DM+Sans">DM Sans</a>
-        </li>
-    </ul>
+        <nav id="navigation">
+            <a href="index.html" class="active" aria-current="page"><img src="images/onyx_logo_black.svg" alt="Company" width="20"></a>
+            <a href="products.html">Store</a>
+            <a href="products.html?category=Smartphone">Smartphones</a>
+            <a href="products.html?category=Monitor">Monitors</a>
+            <a href="products.html?category=Laptop">Laptops</a>
+            <a href="products.html?category=TV">TVs</a>
+            <a href="products.html?category=Tablet">Tablets</a>
+            <a href="products.html?category=Smartwatch">Smartwatches</a>
+            <a href="support.html">Support</a>
+        </nav>
+    </header>
+    <main class="references">
+        <h1>References</h1>
 
-    <h2>Content</h2>
-    <p>All device names, text, titles and descriptions were written by me.</p>
+        <h2>Fonts</h2>
+        <p>The font used is from Google Fonts.</p>
+        <a href="https://fonts.google.com/specimen/DM+Sans">DM Sans</a>
 
-    <h2>Images</h2>
-    <p>All device images were created using artificial intelligence for the fictional brand.</p>
+        <h2>Content</h2>
+        <p>All device names, text, titles and descriptions were written by me.</p>
 
-    <h2>Logos</h2>
-    <p>All the logos were made by me (Jean Franco Carnevali) in Figma.</p>
+        <h2>Images</h2>
+        <p>All device images were created using artificial intelligence for the fictional brand.</p>
 
-    <br>
+        <h2>Logos</h2>
+        <p>All the logos were made by me (Jean Franco Carnevali) in Figma.</p>
+        <br>
 
-    <a href="index.html">Return</a>
+        <a href="index.html" class="main-button">Return</a>
+    </main>
+    <footer>
+        <img src="images/onyx_logo_footer.svg" alt="Company Logo" width="90">
+        <p> © <span id="currentyear"></span> Onyx Corporation. All Rights Reserved.</p>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="support.html">Support</a>
+            <a href="references.html">References</a>
+        </div>
+    </footer>
 </body>
 </html>
